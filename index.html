@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Cartoon Studio</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#111827;color:white;
+ font-family:Arial,sans-serif;
+ display:flex;align-items:center;justify-content:center;
+ min-height:100vh;
+}
+.phone{
+ width:min(100%,390px);
+ aspect-ratio:9/16;
+ background:linear-gradient(#82c9ff 0 55%,#d9e9f4 55%);
+ position:relative;overflow:hidden;
+ border:5px solid #263449;border-radius:24px;
+}
+.header{
+ position:absolute;top:18px;left:0;width:100%;
+ text-align:center;font-weight:bold;font-size:19px;
+ color:#172033;
+}
+.scene{
+ position:absolute;top:28%;width:100%;
+ display:flex;justify-content:space-around;
+}
+.character{width:125px;text-align:center}
+svg{width:115px;height:230px;overflow:visible}
+.head{fill:#fff;stroke:#202b3b;stroke-width:4}
+.orange{fill:#ff8b26;stroke:#202b3b;stroke-width:4}
+.line{
+ stroke:#202b3b;stroke-width:7;
+ stroke-linecap:round;fill:none;
+}
+.eye{fill:#202b3b}
+@keyframes bounce{
+ 0%,100%{transform:translateY(0)}
+ 50%{transform:translateY(-9px)}
+}
+@keyframes wave{
+ 0%,100%{transform:rotate(0)}
+ 50%{transform:rotate(-35deg)}
+}
+.person{animation:bounce 1.5s infinite ease-in-out}
+.arm{transform-origin:55px 105px;animation:wave 1s infinite ease-in-out}
+.bubble{
+ background:white;color:#172033;padding:12px;
+ border-radius:15px;font-size:14px;font-weight:bold;
+ margin:8px auto;max-width:145px;
+ box-shadow:0 3px 10px #0003;
+}
+.ground{
+ position:absolute;bottom:0;width:100%;height:28%;
+ background:#64748b;border-top:7px solid #334155;
+}
+.ground:after{
+ content:"";position:absolute;top:48%;width:100%;
+ border-top:5px dashed white;
+}
+.caption{
+ position:absolute;bottom:12%;width:100%;
+ text-align:center;font-size:19px;font-weight:bold;
+ color:#fff;text-shadow:2px 2px 4px black;
+}
+.footer{
+ position:absolute;bottom:3%;width:100%;
+ text-align:center;font-size:11px;color:white;
+}
+</style>
+</head>
+<body>
+<div class="phone">
+ <div class="header">AI CARTOON STUDIO</div>
+ <div class="scene">
+  <div class="character">
+   <div class="bubble">Hey bro! Where are you going?</div>
+   <svg viewBox="0 0 110 230">
+    <g class="person">
+     <circle class="orange" cx="55" cy="35" r="29"/>
+     <circle class="eye" cx="45" cy="30" r="4"/>
+     <circle class="eye" cx="65" cy="30" r="4"/>
+     <path d="M43 44 Q55 58 68 44" fill="none" stroke="#202b3b" stroke-width="3"/>
+     <path class="line" d="M55 65 V145"/>
+     <path class="line" d="M55 85 L25 120"/>
+     <path class="line arm" d="M55 85 L85 115"/>
+     <path class="line" d="M55 145 L30 205"/>
+     <path class="line" d="M55 145 L80 205"/>
+    </g>
+   </svg>
+  </div>
+  <div class="character">
+   <div class="bubble">I'm going to become rich!</div>
+   <svg viewBox="0 0 110 230">
+    <g class="person">
+     <circle class="head" cx="55" cy="35" r="29"/>
+     <circle class="eye" cx="45" cy="30" r="4"/>
+     <circle class="eye" cx="65" cy="30" r="4"/>
+     <path d="M43 44 Q55 58 68 44" fill="none" stroke="#202b3b" stroke-width="3"/>
+     <path class="line" d="M55 65 V145"/>
+     <path class="line" d="M55 85 L25 115"/>
+     <path class="line arm" d="M55 85 L85 65"/>
+     <path class="line" d="M55 145 L30 205"/>
+     <path class="line" d="M55 145 L80 205"/>
+    </g>
+   </svg>
+  </div>
+ </div>
+ <div class="ground"></div>
+ <div class="caption">THE BIG DREAM 😂</div>
+ <div class="footer">AI CARTOON STUDIO • EPISODE 001</div>
+</div>
+</body>
+  </html>
+  
